@@ -1,0 +1,20 @@
+{
+  "name": "pydantic_ai_tools_nory_x402",
+  "package": "pydantic-ai-tools-nory-x402",
+  "version": "1.0.0",
+  "title": "مكتبة pydantic_ai_tools_nory_x402 — مكتبة pydantic_ai_tools_nory_x402 للغة APL للغة APL",
+  "description": "مكتبة pydantic_ai_tools_nory_x402 للغة APL. كلمات عربية للغة APL تلف حزمة pydantic_ai_tools_nory_x402.",
+  "entry": "pydantic_ai_tools_nory_x402_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydantic-ai-tools-nory-x402"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydantic_ai_tools_nory_x402"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydantic_ai_tools_nory_x402"
+}
